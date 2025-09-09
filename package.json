@@ -31,7 +31,7 @@
     "input-otp": "^1.4.1",
     "jalali-moment": "^3.3.11",
     "lucide-react": "^0.469.0",
-    "next": "15.1.2",
+    "next": "15.4.7",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "react-hot-toast": "^2.4.1",
