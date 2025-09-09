@@ -1,0 +1,47 @@
+import PublisherBox from "@/components/PublisherBox";
+import { BookMediaFile } from "@/types/BookItem";
+import { getPublisher } from "@/utils/api/getPublisher";
+import { Metadata } from "next";
+import React from "react";
+export const metadata: Metadata = {
+  title: "ناشرین مطرح امروز",
+  description: "...",
+};
+export default async function Page() {
+  const data = await getPublisher();
+
+  return (
+    <div className="mb-[178px] max-md:mb-[69px]">
+      <div
+        className="w-full h-[159px] mb-16 max-md:mb-4 mt-4 max-md:h-[177px] px-10 flex flex-row items-center max-md:justify-center relative bg-cover bg-center rounded-lg"
+        style={{ backgroundImage: "url('/Baner.png')" }}
+      >
+        <h1 className="font-black text-4xl text-customGray max-md:text-xl">
+          ناشرین{" "}
+        </h1>
+      </div>
+      <p className="w-full hidden max-md:flex justify-center mb-12 font-black text-customGray">
+        {" "}
+        ناشرین مطرح امروز
+      </p>
+  
+      <div className="mt-14 grid grid-cols-6 max-lg:grid-cols-4 max-md:grid-cols-2 w-full gap-[1px] rounded-xl overflow-hidden max-md:px-4">
+        {data.data.map(
+          (
+            item: {
+              name: string;
+              id: string;
+              gender:string;
+              title:string;
+              books_count: number;
+              media_files: BookMediaFile[];
+            },
+            key: number
+          ) => (
+            <PublisherBox key={key} item={item} />
+          )
+        )}
+      </div>
+    </div>
+  );
+}

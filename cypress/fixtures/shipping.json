@@ -1,0 +1,23 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": "1",
+      "title": "ارسال استاندارد",
+      "description": "تحویل در 2-3 روز کاری",
+      "price": 0,
+      "price_formatted": "رایگان",
+      "is_default": true
+    },
+    {
+      "id": "2",
+      "title": "ارسال سریع",
+      "description": "تحویل در 1 روز کاری",
+      "price": 15000,
+      "price_formatted": "15,000 تومان",
+      "is_default": false
+    }
+  ]
+}
+
+

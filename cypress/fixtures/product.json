@@ -1,0 +1,37 @@
+{
+  "success": true,
+  "data": {
+    "id": 1,
+    "name": "کتاب نمونه",
+    "title": "کتاب نمونه",
+    "description": "توضیحات کتاب نمونه",
+    "price": 50000,
+    "price_formatted": "50,000 تومان",
+    "old_price": 60000,
+    "old_price_formatted": "60,000 تومان",
+    "in_stock_count": 15,
+    "max_number": 10,
+    "images": [
+      {
+        "id": 1,
+        "url": "/placeholder.jpg",
+        "alt": "کتاب نمونه"
+      }
+    ],
+    "author": {
+      "id": 1,
+      "name": "نویسنده نمونه"
+    },
+    "publisher": {
+      "id": 1,
+      "name": "ناشر نمونه"
+    },
+    "category": {
+      "id": 1,
+      "name": "دسته‌بندی نمونه"
+    },
+    "is_available": true,
+    "created_at": "2024-01-01T00:00:00Z",
+    "updated_at": "2024-01-01T00:00:00Z"
+  }
+}

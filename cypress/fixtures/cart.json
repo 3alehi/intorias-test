@@ -1,0 +1,37 @@
+{
+  "success": true,
+  "data": {
+    "items": [
+      {
+        "id": 1,
+        "name": "کتاب نمونه",
+        "quantity": 1,
+        "price": 50000,
+        "price_formatted": "50,000 تومان",
+        "max_number": 10,
+        "in_stock_count": 15,
+        "image": "/placeholder.jpg"
+      }
+    ],
+    "old_total_items": 1,
+    "total_main_price": 50000,
+    "old_total_price": 50000,
+    "old_total_price_formatted": "50,000 تومان",
+    "total_price": 50000,
+    "total_price_formatted": "50,000 تومان",
+    "shipping_price": 0,
+    "shipping_price_formatted": "رایگان",
+    "is_shipping_free": true,
+    "profit": 0,
+    "profit_formatted": "0 تومان",
+    "address": {
+      "id": "1",
+      "full_name": "کاربر نمونه",
+      "phone": "09123456789",
+      "address": "تهران، خیابان نمونه، پلاک 123"
+    },
+    "address_id": "1"
+  }
+}
+
+
